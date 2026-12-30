@@ -31,7 +31,7 @@
     <deepCountPerPortion>11</deepCountPerPortion>
     <deepLumpSizeRange>2~7</deepLumpSizeRange>
     <burnableByRecipe>false</burnableByRecipe>
-    <smeltable>true</smeltable>
+    <!-- <smeltable>true</smeltable> has nothing to smelt into-->
   </ThingDef>
   
   <ThingDef ParentName="ResourceBase">
