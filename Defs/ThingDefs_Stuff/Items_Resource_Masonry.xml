@@ -22,7 +22,8 @@
 		</statBases>
 		<stuffProps>
 			<color>(119,79,57)</color>
-			<soundImpactStuff>BulletImpact_Ground</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Ground</soundImpactBullet> <!-- 1.6 sound fix-->
+			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee> <!-- 1.6 sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
 			<stuffAdjective>brick</stuffAdjective>
@@ -69,7 +70,8 @@
 		</thingCategories>
 		<stuffProps>
 			<color>(120,120,120)</color>
-			<soundImpactStuff>BulletImpact_Ground</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Ground</soundImpactBullet> <!-- 1.6 sound fix-->
+			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee> <!-- 1.6 sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
 			<stuffAdjective>concrete</stuffAdjective>
@@ -113,7 +115,8 @@
 		</thingCategories>
 		<stuffProps>
 			<color>(140,140,160)</color>
-			<soundImpactStuff>BulletImpact_Ground</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Ground</soundImpactBullet> <!-- 1.6 sound fix-->
+			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee> <!-- 1.6 sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
 			<stuffAdjective>reinforced concrete</stuffAdjective>
