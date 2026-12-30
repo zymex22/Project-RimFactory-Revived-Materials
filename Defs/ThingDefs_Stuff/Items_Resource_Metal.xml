@@ -40,7 +40,8 @@
       <commonality>1.00</commonality>
       <constructEffect>ConstructMetal</constructEffect>
       <color>(200, 183, 183)</color>
-      <soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+      <soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
       <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
       <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
       <appearance>RustyAM</appearance>
@@ -88,7 +89,8 @@
       <color>(175, 73, 27)</color>
       <commonality>0.12</commonality>
       <constructEffect>ConstructMetal</constructEffect>
-      <soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+      <soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
       <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
       <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
       <appearance>CopperAM</appearance>
@@ -154,7 +156,8 @@
       <color>(175, 73, 27)</color>
       <commonality>0.12</commonality>
       <constructEffect>ConstructMetal</constructEffect>
-      <soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+      <soundImpactBullet>BulletImpact_Metal</soundImpactBullet>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee>
       <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
       <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
       <statOffsets>
@@ -206,7 +209,8 @@
       <commonality>0.08</commonality>
       <constructEffect>ConstructMetal</constructEffect>
       <color>(221,211,210)</color>
-      <soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+      <soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
       <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
       <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
       <statOffsets>

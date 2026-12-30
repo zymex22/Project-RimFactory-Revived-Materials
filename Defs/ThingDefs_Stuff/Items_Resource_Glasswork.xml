@@ -31,7 +31,8 @@
 			<commonality>0</commonality>
 			<constructEffect>ConstructMetal</constructEffect>
 			<color>(230,245,236)</color>
-			<soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+      		<soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      		<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
 			<stuffAdjective>glass</stuffAdjective>
@@ -73,7 +74,8 @@
 			<commonality>0</commonality>
 			<constructEffect>ConstructMetal</constructEffect>
 			<color>(175,238,238)</color>
-			<soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      		<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
 			<stuffAdjective>reinforced glass</stuffAdjective>

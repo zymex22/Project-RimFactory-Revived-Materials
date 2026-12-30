@@ -24,6 +24,7 @@
       <mineableYield>40</mineableYield>
       <mineableScatterCommonality>1</mineableScatterCommonality>
       <mineableScatterLumpSizeRange>15~25</mineableScatterLumpSizeRange>
+      <veinMineable>true</veinMineable>
     </building>
   </ThingDef>
 
@@ -48,6 +49,7 @@
       <mineableYield>55</mineableYield>
       <mineableScatterCommonality>0.8</mineableScatterCommonality>
       <mineableScatterLumpSizeRange>15~20</mineableScatterLumpSizeRange>
+      <veinMineable>true</veinMineable>
     </building>
   </ThingDef>
 
@@ -72,6 +74,7 @@
       <mineableYield>40</mineableYield>
       <mineableScatterCommonality>0.2</mineableScatterCommonality>
       <mineableScatterLumpSizeRange>15~30</mineableScatterLumpSizeRange>
+      <veinMineable>true</veinMineable>
     </building>
   </ThingDef>
 
@@ -96,6 +99,7 @@
       <mineableYield>20</mineableYield>
       <mineableScatterCommonality>0.2</mineableScatterCommonality>
       <mineableScatterLumpSizeRange>10~20</mineableScatterLumpSizeRange>
+      <veinMineable>true</veinMineable>
     </building>
     <comps>
       <li Class="CompProperties_Glower">
@@ -126,6 +130,7 @@
       <mineableYield>20</mineableYield>
       <mineableScatterCommonality>0.2</mineableScatterCommonality>
       <mineableScatterLumpSizeRange>10~20</mineableScatterLumpSizeRange>
+      <veinMineable>true</veinMineable>
     </building>
   </ThingDef>
 
@@ -153,6 +158,7 @@
         <min>50</min>
         <max>50</max>
       </mineableScatterLumpSizeRange>
+      <veinMineable>true</veinMineable>
     </building>
   </ThingDef>
 

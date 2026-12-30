@@ -11,6 +11,7 @@
 			  <mineableYield>40</mineableYield>
 			  <mineableScatterCommonality>0.1</mineableScatterCommonality>
 			  <mineableScatterLumpSizeRange>4~12</mineableScatterLumpSizeRange>
+			  <veinMineable>true</veinMineable>
 			</building>
 		</value>
 	</Operation>

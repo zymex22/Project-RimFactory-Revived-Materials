@@ -74,7 +74,8 @@
 			<commonality>0.3</commonality>
 			<constructEffect>ConstructWood</constructEffect>
 			<color>(50,50,50)</color>
-			<soundImpactStuff>BulletImpact_Wood</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Wood</soundImpactBullet> <!--1.6+ sound fix-->
+			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Wood</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Wood</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Wood</soundMeleeHitBlunt>
 			<statOffsets>
@@ -127,7 +128,8 @@
 			<commonality>0.3</commonality>
 			<constructEffect>ConstructWood</constructEffect>
 			<color>(100,100,100)</color>
-			<soundImpactStuff>BulletImpact_Wood</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Wood</soundImpactBullet> <!--1.6+ sound fix-->
+			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Wood</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Wood</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Wood</soundMeleeHitBlunt>
 			<statOffsets>
@@ -180,7 +182,8 @@
 			<commonality>0.02</commonality>
 			<constructEffect>ConstructMetal</constructEffect>
 			<color>(75,75,75)</color>
-			<soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      		<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
 			<stuffAdjective>carbon plate</stuffAdjective>
@@ -226,7 +229,8 @@
 			<commonality>0.02</commonality>
 			<color>(148,176,180)</color>
 			<constructEffect>ConstructMetal</constructEffect>
-			<soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+      		<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
 			<statOffsets>
@@ -281,7 +285,8 @@
 			<commonality>0.05</commonality>
 			<color>(148,176,180)</color>
 			<constructEffect>ConstructMetal</constructEffect>
-			<soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+			<soundImpactBullet>BulletImpact_Metal</soundImpactBullet> <!--1.6+ sound fix-->
+     		<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee> <!--1.6+ sound fix-->
 			<soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
 			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
 			<stuffAdjective>diamond</stuffAdjective>

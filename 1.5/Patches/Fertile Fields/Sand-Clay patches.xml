@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>DocUniversalResources</li>
+		</mods>
+		<nomatch Class="PatchOperationFindMod">
+			<mods>
+				<li>Fertile Fields [1.1]</li>
+			</mods>
+			<match Class="PatchOperationSequence">
+				<success>Always</success>
+				<operations>
+					<li Class="PatchOperationReplace">
+						<success>Always</success>
+						<xpath>/Defs/*//thingDef[text()="PRF_RawClay"]</xpath>
+						<value>
+							<thingDef>RFFClay</thingDef>
+						</value>
+					</li>
+
+					<li Class="PatchOperationSetName">
+						<success>Always</success>
+						<xpath>/Defs//*[self::PRF_RawClay]</xpath>
+						<name>RFFClay</name>
+					</li>
+
+					<li Class="PatchOperationReplace">
+						<success>Always</success>
+						<xpath>/Defs/*//li[text()="PRF_RawClay"]</xpath>
+						<value>
+							<li>RFFClay</li>
+						</value>
+					</li>
+
+					<li Class="PatchOperationReplace">
+						<success>Always</success>
+						<xpath>/Defs/*//thingDef[text()="PRF_RawSand"]</xpath>
+						<value>
+							<thingDef>SandPile</thingDef>
+						</value>
+					</li>
+
+					<li Class="PatchOperationSetName">
+						<success>Always</success>
+						<xpath>/Defs//*[self::PRF_RawSand]</xpath>
+						<name>SandPile</name>
+					</li>
+
+					<li Class="PatchOperationReplace">
+						<success>Always</success>
+						<xpath>/Defs/*//li[text()="PRF_RawSand"]</xpath>
+						<value>
+							<li>SandPile</li>
+						</value>
+					</li>
+					<!-- Use prf textures -->
+					<!-- <li Class="PatchOperationReplace">
+						<xpath>/Defs/ThingDef[@Name="RFFClay"]/graphicData</xpath>
+						<value>
+							<graphicData>
+								<texPath>Resources/PRF_Clay</texPath>
+								<graphicClass>Graphic_StackCount</graphicClass>
+							</graphicData>
+						</value>
+					</li>
+					<li Class="PatchOperationReplace">
+						<xpath>/Defs/ThingDef[@Name="SandPile"]/graphicData</xpath>
+						<value>
+							<graphicData>
+								<texPath>Resources/PRF_Cement</texPath>
+								<graphicClass>Graphic_Single</graphicClass>
+								<drawSize>(0.9,0.9)</drawSize>
+							</graphicData>
+						</value>
+					</li> -->
+					<!-- Remove PRF ores and use ff ones instead. -->
+					<li Class="PatchOperationRemove">
+						<xpath>/Defs/ThingDef[defName="PRF_RawClay"]</xpath>
+					</li>
+					<li Class="PatchOperationRemove">
+						<xpath>/Defs/ThingDef[defName="PRF_RawSand"]</xpath>
+					</li>
+				</operations>
+			</match>
+		</nomatch>
+	</Operation>
+
+	<!-- IF NOT INSTALLED DO THIS -->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Fertile Fields [1.1]</li>
+		</mods>
+		<nomatch Class="PatchOperationSequence">
+			<success>Always</success>
+			<operations>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_DeepQuarry_mkI"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
+					<value>
+						<PRF_RawSand Weight="0.02" Count="10" />
+						<PRF_RawClay Weight="0.04" Count="20" />
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_DeepQuarry_mkII"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
+					<value>
+						<PRF_RawSand Weight="0.02" Count="20" />
+						<PRF_RawClay Weight="0.04" Count="40" />
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_DeepQuarry_mkIII"]/modExtensions/li[@Class="ProjectRimFactory.Common.ModExtension_ModifyProduct"]/bonusYields</xpath>
+					<value>
+						<PRF_RawSand Weight="0.02" Count="40" />
+						<PRF_RawClay Weight="0.04" Count="50" />
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName = "PRF_MineShaft"]/recipes</xpath>
+					<value>
+						<li>PRF_DigClay</li>
+						<li>PRF_DigSand</li>
+					</value>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+
+</Patch>

@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/TraderKindDef[defName = "Orbital_BulkGoods"]/stockGenerators</xpath>
+		<value>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Iron</thingDef>
+				<countRange>500~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Copper</thingDef>
+				<countRange>600~900</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_StainlessSteel</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Cement</thingDef>
+				<countRange>800~1000</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Concrete</thingDef>
+				<countRange>600~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_RefConcrete</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_MixedPlastic</thingDef>
+				<countRange>200~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Polyester</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Kevlar</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonFiber</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonKevlarComposite</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonPlate</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_SyntheticDiamond</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CrystalPowder</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Coal</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Coke</thingDef>
+				<countRange>50~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Oil</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Glass</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_RGlass</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/TraderKindDef[defName = "Caravan_Outlander_BulkGoods"]/stockGenerators</xpath>
+		<value>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Iron</thingDef>
+				<countRange>500~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Copper</thingDef>
+				<countRange>600~900</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_StainlessSteel</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Cement</thingDef>
+				<countRange>800~1000</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Concrete</thingDef>
+				<countRange>600~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_RefConcrete</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_MixedPlastic</thingDef>
+				<countRange>200~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Polyester</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Kevlar</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonFiber</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonKevlarComposite</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonPlate</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_SyntheticDiamond</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CrystalPowder</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Coal</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Coke</thingDef>
+				<countRange>50~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Oil</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Glass</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_RGlass</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/TraderKindDef[defName = "Base_Outlander_Standard"]/stockGenerators</xpath>
+		<value>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_StainlessSteel</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Cement</thingDef>
+				<countRange>800~1000</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Polyester</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Kevlar</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonFiber</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonKevlarComposite</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_SyntheticDiamond</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CrystalPowder</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/TraderKindDef[defName = "Base_Outlander_Standard"]/stockGenerators</xpath>
+		<value>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_StainlessSteel</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Cement</thingDef>
+				<countRange>800~1000</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Polyester</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Kevlar</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonFiber</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonKevlarComposite</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_SyntheticDiamond</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CrystalPowder</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+		</value>
+	</Operation>
+
+
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/TraderKindDef[defName = "PRF_Factory_Supplier"]/stockGenerators</xpath>
+		<value>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Iron</thingDef>
+				<countRange>500~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Copper</thingDef>
+				<countRange>600~900</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_StainlessSteel</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Cement</thingDef>
+				<countRange>800~1000</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Concrete</thingDef>
+				<countRange>600~800</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_RefConcrete</thingDef>
+				<countRange>200~500</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_MixedPlastic</thingDef>
+				<countRange>200~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Polyester</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Kevlar</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonFiber</thingDef>
+				<countRange>100~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonKevlarComposite</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CarbonPlate</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_SyntheticDiamond</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_CrystalPowder</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Coal</thingDef>
+				<countRange>100~300</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Coke</thingDef>
+				<countRange>50~200</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Oil</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_Glass</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>PRF_RGlass</thingDef>
+				<countRange>50~100</countRange>
+			</li>
+		</value>
+	</Operation>
+
+	<!-- ================== Royalty patches =====================-->
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<!-- Set favor value for all Gemstones -->
+				<li Class="PatchOperationAdd">
+					<xpath>/Defs/ThingDef[defName="PRF_RawDiamond"]/statBases</xpath>
+					<value>
+						<RoyalFavorValue>0.035</RoyalFavorValue>
+					</value>
+				</li>
+
+				<!-- If Jewelry mod isnt installed add... -->
+				<li Class="PatchOperationFindMod">
+					<mods>
+						<li>Jewelry</li>
+					</mods>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<!-- Update trader to accept Gemstones trade tag -->
+							<li Class="PatchOperationAdd">
+								<xpath>/Defs/TraderKindDef[defName="Empire_Caravan_TributeCollector"]/stockGenerators</xpath>
+								<value>
+									<li Class="StockGenerator_BuyTradeTag">
+										<tag>Gemstones</tag>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+
+</Patch>

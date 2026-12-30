@@ -131,7 +131,7 @@
     <designatorDropdown>PRF_IndustryGroup</designatorDropdown>
     <size>(3,3)</size>
     <inspectorTabs>
-      <li>ProjectRimFactory.SAL3.UI.ITab_SAL3Bills</li>
+      <li>ITab_Bills</li> <!-- changed in newer versions from ProjectRimFactory.SAL3.UI.ITab_SAL3Bills -->
       <li>ProjectRimFactory.Common.ITab_PowerSupply</li>      <!-- Power boost -->
     </inspectorTabs>
     <statBases>
@@ -238,7 +238,7 @@
     <designatorDropdown>PRF_IndustryGroup</designatorDropdown>
     <size>(2,2)</size>
     <inspectorTabs>
-      <li>ProjectRimFactory.SAL3.UI.ITab_SAL3Bills</li>
+      <li>ITab_Bills</li> <!-- changed in newer versions from ProjectRimFactory.SAL3.UI.ITab_SAL3Bills -->
       <li>ProjectRimFactory.Common.ITab_PowerSupply</li>      <!-- Power boost -->
     </inspectorTabs>
     <statBases>
