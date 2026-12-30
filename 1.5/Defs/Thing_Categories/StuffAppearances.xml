@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <StuffAppearanceDef>
+    <defName>SmoothAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>BricksAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>GlassAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>FiberAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>QuartzAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>ReinforceAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>RustyAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>RefConcreteAM</defName>
+  </StuffAppearanceDef>
+
+  <StuffAppearanceDef>
+    <defName>CopperAM</defName>
+  </StuffAppearanceDef>
+
+</Defs>
+

@@ -1,0 +1,519 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- ===================================== Basic Plastic ======================================== -->
+	<RecipeDef>
+		<defName>PRF_MakeMixedPlasticOil</defName>
+		<label>make plastic from oil</label>
+		<description>Reform the hydrocarbons within oil to produce a solidified form that can be used in construction.</description>
+		<jobString>Making plastic.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_Oil</li>
+					</thingDefs>
+				</filter>
+				<count>11</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>PRF_Oil</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<PRF_MixedPlastic>10</PRF_MixedPlastic>
+		</products>
+		<workAmount>600</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<recipeUsers>
+			<li>PRF_MaterialsRefinery</li>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+		<researchPrerequisite>PRF_Research_BasicPlastics</researchPrerequisite>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakeMixedPlasticBulkOil</defName>
+		<label>make bulk plastic from oil</label>
+		<description>Reform the hydrocarbons within oil to produce a large solidified form that can be used in construction.</description>
+		<jobString>Making plastic.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>6</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_Oil</li>
+					</thingDefs>
+				</filter>
+				<count>110</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>PRF_Oil</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<PRF_MixedPlastic>100</PRF_MixedPlastic>
+		</products>
+		<workAmount>6000</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<recipeUsers>
+			<li>PRF_MaterialsRefinery</li>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+		<researchPrerequisite>PRF_Research_AdvPlastics</researchPrerequisite>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakeMixedPlasticOilChem</defName>
+		<label>make plastic from chemfuel</label>
+		<description>Reform the hydrocarbons within chemfuel to produce a solidified form that can be used in construction.</description>
+		<jobString>Making plastic.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Chemfuel</li>
+					</thingDefs>
+				</filter>
+				<count>25</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Chemfuel</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<PRF_MixedPlastic>10</PRF_MixedPlastic>
+		</products>
+		<workAmount>600</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<recipeUsers>
+			<li>PRF_MaterialsRefinery</li>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+		<researchPrerequisite>PRF_Research_BasicPlastics</researchPrerequisite>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakeMixedPlasticBulkOilChem</defName>
+		<label>make bulk plastic from chemfuel</label>
+		<description>Reform the hydrocarbons within chemfuel to produce a large solidified form that can be used in construction.</description>
+		<jobString>Making plastic.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>6</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Chemfuel</li>
+					</thingDefs>
+				</filter>
+				<count>250</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Chemfuel</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<PRF_MixedPlastic>100</PRF_MixedPlastic>
+		</products>
+		<workAmount>6000</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<recipeUsers>
+			<li>PRF_MaterialsRefinery</li>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+		<researchPrerequisite>PRF_Research_AdvPlastics</researchPrerequisite>
+	</RecipeDef>
+
+
+
+	<!-- ===================================== Polyester Fibre ======================================== -->
+	<RecipeDef>
+		<defName>PRF_MakePolyesterFibre</defName>
+		<label>make polyester fibre</label>
+		<description>By denaturing and reforming plastics through the process of polycondensation, small fibres of polyester can be made, however they will require further work at a tailor bench to be made into a usable fabric.</description>
+		<jobString>Making polyester fibre.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Chemfuel</li>
+					</thingDefs>
+				</filter>
+				<count>4</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>6</count>
+			</li>
+		</ingredients>
+		<products>
+			<PRF_Polyester>20</PRF_Polyester>
+		</products>
+		<workAmount>500</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_AdvPlastics</researchPrerequisite>
+		<recipeUsers>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakePolyesterFibreBulk</defName>
+		<label>make bulk polyester fibre</label>
+		<description>By denaturing and reforming lots of plastics through the process of polycondensation,lots of small fibres of polyester can be made, however they will require further work at a tailor bench to be made into a usable fabric.</description>
+		<jobString>Making polyester fibre.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>6</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Chemfuel</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>60</count>
+			</li>
+		</ingredients>
+		<products>
+			<PRF_Polyester>100</PRF_Polyester>
+		</products>
+		<workAmount>4500</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_BasicPlasticTextiles</researchPrerequisite>
+		<recipeUsers>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+	</RecipeDef>
+
+
+
+	<!-- ===================================== Kevlar ======================================== -->
+	<RecipeDef>
+		<defName>PRF_MakeKevlarFibre</defName>
+		<label>make kevlar fibre</label>
+		<description>Produce an extremely sharp resistant fibres for use in clothing.</description>
+		<jobString>Making kevlar fibre.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Chemfuel</li>
+					</thingDefs>
+				</filter>
+				<count>6</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+		</ingredients>
+		<products>
+			<PRF_Kevlar>20</PRF_Kevlar>
+		</products>
+		<workAmount>1200</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_BasicPlasticTextiles</researchPrerequisite>
+		<recipeUsers>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakeKevlarFibreBulk</defName>
+		<label>make bulk kevlar fibre</label>
+		<description>Produce a large batch of extremely sharp resistant fibres for use in clothing.</description>
+		<jobString>Making kevlar fibre.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>12</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Chemfuel</li>
+					</thingDefs>
+				</filter>
+				<count>60</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>200</count>
+			</li>
+		</ingredients>
+		<products>
+			<PRF_Kevlar>200</PRF_Kevlar>
+		</products>
+		<workAmount>6500</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_AdvPlasticTextiles</researchPrerequisite>
+		<recipeUsers>
+			<li>BiofuelRefinery</li>
+		</recipeUsers>
+	</RecipeDef>
+
+
+	<!-- ===================================== Synthread ======================================== -->
+
+	<RecipeDef>
+		<defName>PRF_MakeSynthread</defName>
+		<label>make synthread</label>
+		<description>Produce synthread, an urbworld material with multiple uses.</description>
+		<jobString>Making synthread.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>12</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_Kevlar</li>
+					</thingDefs>
+				</filter>
+				<count>15</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+		</ingredients>
+		<products>
+			<Synthread>20</Synthread>
+		</products>
+		<workAmount>1200</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_AdvPlasticTextiles</researchPrerequisite>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakeSynthreadBulk</defName>
+		<label>make synthread in bulk</label>
+		<description>Produce a batch of synthread, an urbworld material with multiple uses.</description>
+		<jobString>Making synthread.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>13</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_Kevlar</li>
+					</thingDefs>
+				</filter>
+				<count>150</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>200</count>
+			</li>
+		</ingredients>
+		<products>
+			<Synthread>200</Synthread>
+		</products>
+		<workAmount>10000</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_GlitterPlasticTextiles</researchPrerequisite>
+	</RecipeDef>
+
+
+
+	<!-- ===================================== Hyperweave ======================================== -->
+
+	<RecipeDef>
+		<defName>PRF_MakeHyperweave</defName>
+		<label>make hyperweave</label>
+		<description>Produce hyperweave (or at least a close copy), a glitterworld material with multiple uses.</description>
+		<jobString>Making hyperweave.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>14</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_Kevlar</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_CarbonFiber</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+		</ingredients>
+		<products>
+			<Hyperweave>10</Hyperweave>
+		</products>
+		<workAmount>1500</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_AdvPlasticTextiles</researchPrerequisite>
+	</RecipeDef>
+
+	<RecipeDef>
+		<defName>PRF_MakeHyperweaveBulk</defName>
+		<label>make hyperweave in bulk</label>
+		<description>Produce a batch of hyperweave (or at least a close copy), a glitterworld material with multiple uses.</description>
+		<jobString>Making hyperweave.</jobString>
+		<allowMixingIngredients>false</allowMixingIngredients>
+		<skillRequirements>
+			<Crafting>16</Crafting>
+		</skillRequirements>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_Kevlar</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_CarbonFiber</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>PRF_MixedPlastic</li>
+					</thingDefs>
+				</filter>
+				<count>100</count>
+			</li>
+		</ingredients>
+		<products>
+			<Hyperweave>110</Hyperweave>
+		</products>
+		<workAmount>12000</workAmount>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.75</workSkillLearnFactor>
+		<effectWorking>Cremate</effectWorking>
+		<soundWorking>Recipe_Cremate</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<researchPrerequisite>PRF_Research_AdvPlasticTextiles</researchPrerequisite>
+	</RecipeDef>
+
+
+</Defs>

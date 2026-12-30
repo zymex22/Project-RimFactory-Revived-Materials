@@ -1,0 +1,745 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- ==================== Quartz light base ==================== -->
+	<ThingDef Abstract="True" Name="PRF_QuartzLightBase" ParentName="BuildingBase">
+		<thingCategories>
+			<li>BuildingsFurniture</li>
+		</thingCategories>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<altitudeLayer>Item</altitudeLayer>
+		<passability>Standable</passability>
+		<statBases>
+			<MaxHitPoints>10</MaxHitPoints>
+			<WorkToBuild>100</WorkToBuild>
+			<Flammability>0</Flammability>
+			<Mass>1</Mass>
+		</statBases>
+		<size>(1,1)</size>
+		<designationCategory>Furniture</designationCategory>
+		<rotatable>true</rotatable>
+		<selectable>true</selectable>
+		<pathCost>0</pathCost>
+	</ThingDef>
+
+	<!-- ==================== Quartz Torches ==================== -->
+	<ThingDef ParentName="PRF_QuartzLightBase">
+		<defName>PRF_QuartzTorch</defName>
+		<label>quartz torch</label>
+		<description>Glowing quartz crystals attached to a stick, to provide some early lighting for your cavemens.\nI wonder what possible sideeffects this strange glowing crystal would do to me while i sleep next to it?</description>
+		<graphicData>
+			<texPath>Building/sconce</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<costList>
+			<WoodLog>1</WoodLog>
+			<PRF_quartz>1</PRF_quartz>
+		</costList>
+		<statBases>
+			<Beauty>5</Beauty>
+			<WorkToBuild>60</WorkToBuild>
+			<Flammability>0.0</Flammability>
+			<Mass>1.5</Mass>
+		</statBases>
+		<building>
+			<isEdifice>false</isEdifice>
+			<artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+		</building>
+		<techLevel>Neolithic</techLevel>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+		<fillPercent>0</fillPercent>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>8</glowRadius>
+				<glowColor>(140,200,250,0)</glowColor>
+				<key>PRF_Cool_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+				</moreColors>
+			</li>
+		</comps>
+		<constructEffect>ConstructMetal</constructEffect>
+		<specialDisplayRadius>7</specialDisplayRadius>
+		<leaveResourcesWhenKilled>True</leaveResourcesWhenKilled>
+	</ThingDef>
+
+	<!-- ==================== Quartz Wall lamp ==================== -->
+	<!-- We could make this electric later? and let it use small amount of electricity to light up cheaper and more bluish, purple, white tones. -->
+	<ThingDef ParentName="PRF_QuartzLightBase">
+		<defName>PRF_QuartzWallLamp</defName>
+		<label>quartz WallLamp</label>
+		<description>Quartz wall lamp, by putting electricity to theese strange quartz crystal, we managed to get it shine brighter and in a wider spectrum of light.</description>
+		<graphicData>
+			<texPath>Building/PRF_WallLight</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<shaderType>MoteGlow</shaderType>
+			<drawSize>1,1</drawSize>
+		</graphicData>
+		<uiIconPath>Building/PRF_WallLight_MenuIcon</uiIconPath>
+		<uiIconScale>0.90</uiIconScale>
+		<rotatable>true</rotatable>
+		<size>(1,1)</size>
+		<designationCategory>Furniture</designationCategory>
+		<pathCost>0</pathCost>
+		<costList>
+			<Steel>5</Steel>
+			<PRF_quartz>1</PRF_quartz>
+		</costList>
+		<statBases>
+			<Beauty>5</Beauty>
+			<WorkToBuild>60</WorkToBuild>
+			<Flammability>0.0</Flammability>
+			<Mass>1.5</Mass>
+		</statBases>
+		<building>
+			<isEdifice>false</isEdifice>
+			<canPlaceOverWall>true</canPlaceOverWall>
+		</building>
+		<placeWorkers>
+			<li>ProjectRimFactory.AutoMachineTool.PlaceWorker_WallEmbedded</li>
+		</placeWorkers>
+		<constructEffect>ConstructMetal</constructEffect>
+		<techLevel>Industrial</techLevel>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+		<clearBuildingArea>false</clearBuildingArea>
+		<fillPercent>0</fillPercent>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>12</glowRadius>
+				<glowColor>(140,200,250,0)</glowColor>
+				<key>PRF_Cool_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Magenta</key>
+						<color>(245,10,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+			</li>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>5</basePowerConsumption>
+				<shortCircuitInRain>false</shortCircuitInRain>
+			</li>
+			<li Class="CompProperties_Flickable" />
+		</comps>
+		<researchPrerequisites>
+			<li>Electricity</li>
+		</researchPrerequisites>
+		<specialDisplayRadius>11</specialDisplayRadius>
+	</ThingDef>
+
+
+
+
+	<!-- ==================== Quartz Pylon ==================== -->
+	<ThingDef ParentName="LampBase">
+		<defName>PRF_QuartzPylon</defName>
+		<label>crystal pylon</label>
+		<description>A simple pylon provide a small area with light. For some reason, it never feels like enough have been built.\nGood decoration for endtables and drawers and other places where it can be placed on top.</description>
+		<graphicData>
+			<texPath>Building/Pylon/PRF_Pylon</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<!-- <shaderType>CutoutComplex</shaderType> -->
+			<drawSize>(1,1)</drawSize>
+			<drawRotated>false</drawRotated>
+		</graphicData>
+		<uiIconPath>Building/Pylon/Pylon_MenuIcon</uiIconPath>
+		<uiIconScale>0.90</uiIconScale>
+		<rotatable>true</rotatable>
+		<clearBuildingArea>false</clearBuildingArea>
+		<size>(1,1)</size>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+		<designationCategory>Furniture</designationCategory>
+		<pathCost>1</pathCost>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>			<!-- sc hp -->
+			<Beauty>5</Beauty>
+			<WorkToBuild>30</WorkToBuild>			<!-- build time -->
+			<Flammability>0.1</Flammability>
+			<Mass>1.5</Mass>
+		</statBases>
+		<costList>
+			<Steel>10</Steel>
+			<PRF_CrystalPowder>10</PRF_CrystalPowder>
+		</costList>
+		<building>
+			<isEdifice>false</isEdifice>
+			<artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+		</building>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>8</glowRadius>				<!-- sc supported pop. -->
+				<glowColor>(140,200,250,0)</glowColor>
+				<key>PRF_Cool_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+			</li>
+			<li Class="CompProperties_Facility">
+				<statOffsets>
+					<Comfort>0.05</Comfort>
+					<!-- <ImmunityGainSpeedFactor>0.8</ImmunityGainSpeedFactor> -->
+					<BedRestEffectiveness>0.1</BedRestEffectiveness>
+					<!-- <SurgerySuccessChanceFactor>0</SurgerySuccessChanceFactor> -->
+				</statOffsets>
+				<maxSimultaneous>1</maxSimultaneous>
+				<maxDistance>6</maxDistance>				<!-- same as dresser -->
+				<mustBePlacedAdjacentCardinalToBedHead>false</mustBePlacedAdjacentCardinalToBedHead>
+			</li>
+		</comps>
+		<placeWorkers>
+			<li>PlaceWorker_ShowFacilitiesConnections</li>
+		</placeWorkers>
+		<specialDisplayRadius>7</specialDisplayRadius>
+	</ThingDef>
+
+
+	<!-- ==================== Quartz street light 1 ==================== -->
+	<!-- <ThingDef ParentName="LampBase">
+		<defName>PRF_QuartzLamp</defName>
+		<label>crystal lamp</label>
+		<description>A light pole designed for outdoor use.  Basically a glowy rock on a big stick.  Does not need power, but maybe you don't want to loiter next to it.</description>
+		<graphicData>
+			<texPath>Building/Lamp/CrystalLamp</texPath>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2,6)</drawSize>
+		</graphicData>
+		<uiIconPath>Building/Lamp/CrystalLamp_MenuIcon</uiIconPath>
+		<rotatable>false</rotatable>
+		<size>(1,1)</size>
+		<altitudeLayer>Building</altitudeLayer>
+		<designationCategory>Furniture</designationCategory>
+		<pathCost>30</pathCost>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>25</costStuffCount>
+		<costList>
+			<PRF_quartz>10</PRF_quartz>
+		</costList>
+		<statBases>
+			<Beauty>10</Beauty>
+			<WorkToBuild>200</WorkToBuild>
+			<Flammability>0.1</Flammability>
+			<Mass>3.5</Mass>
+		</statBases>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>9</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<specialDisplayRadius>9</specialDisplayRadius>
+	</ThingDef> -->
+
+
+	<!-- ==================== Quartz street light 2 ==================== -->
+	<!-- <ThingDef ParentName="LampBase">
+		<defName>PRF_QuartzElectricLamp</defName>
+		<label>electric crystal lamp</label>
+		<description>An electrically augmented light pole designed for outdoor use. You still maybe don't want to loiter next to it.</description>
+		<graphicData>
+			<texPath>Building/Lamp/ElectricLamp</texPath>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2,6)</drawSize>
+		</graphicData>
+		<uiIconPath>Building/Lamp/ElectricLamp_MenuIcon</uiIconPath>
+		<rotatable>false</rotatable>
+		<size>(1,1)</size>
+		<altitudeLayer>Building</altitudeLayer>
+		<designationCategory>Furniture</designationCategory>
+		<pathCost>30</pathCost>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>25</costStuffCount>
+		<costList>
+			<PRF_CrystalPowder>20</PRF_CrystalPowder>
+		</costList>
+		<statBases>
+			<Beauty>15</Beauty>
+			<WorkToBuild>275</WorkToBuild>
+			<Flammability>0.1</Flammability>
+			<Mass>3.6</Mass>
+		</statBases>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>16</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>15</basePowerConsumption>
+				<shortCircuitInRain>false</shortCircuitInRain>
+			</li>
+			<li Class="CompProperties_Flickable" />
+		</comps>
+		<specialDisplayRadius>16</specialDisplayRadius>
+	</ThingDef> -->
+
+
+<!-- ==================== Crystal chandelier ==================== -->
+	<DesignatorDropdownGroupDef>
+		<defName>PRF_Chandelier</defName>
+	</DesignatorDropdownGroupDef>
+
+	<ThingDef ParentName="FurnitureBase">
+		<defName>PRF_CrystalChandelierSmall</defName>
+		<label>small crystal chandelier</label>
+		<graphicData>
+			<texPath>Building/CrystalChandelier</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(0.75,0.75)</drawSize>
+		</graphicData>
+		<size>(1,1)</size>
+		<constructEffect>ConstructMetal</constructEffect>
+		<rotatable>false</rotatable>
+		<fillPercent>0</fillPercent>
+		<selectable>true</selectable>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>Blueprint</altitudeLayer>
+		<passability>Standable</passability>
+		<designationCategory>Furniture</designationCategory>
+		<statBases>
+			<Flammability>0</Flammability>
+			<WorkToBuild>300</WorkToBuild>
+			<Mass>2</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designatorDropdown>PRF_Chandelier</designatorDropdown>
+		<costList>
+			<PRF_CrystalPowder>10</PRF_CrystalPowder>
+			<WoodLog>10</WoodLog>
+			<PRF_Iron>5</PRF_Iron>
+		</costList>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>15</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<specialDisplayRadius>15</specialDisplayRadius>
+	</ThingDef>
+
+	<ThingDef ParentName="FurnitureBase">
+		<defName>PRF_CrystalChandelierMedium</defName>
+		<label>medium crystal chandelier</label>
+		<graphicData>
+			<texPath>Building/CrystalChandelier</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<size>(2,2)</size>
+		<rotatable>false</rotatable>
+		<constructEffect>ConstructMetal</constructEffect>
+		<fillPercent>0</fillPercent>
+		<selectable>true</selectable>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>Blueprint</altitudeLayer>
+		<passability>Standable</passability>
+		<designationCategory>Furniture</designationCategory>
+		<statBases>
+			<Flammability>0</Flammability>
+			<WorkToBuild>400</WorkToBuild>
+			<Mass>4</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designatorDropdown>PRF_Chandelier</designatorDropdown>
+		<costList>
+			<PRF_CrystalPowder>15</PRF_CrystalPowder>
+			<WoodLog>15</WoodLog>
+			<PRF_Iron>5</PRF_Iron>
+		</costList>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>20</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<specialDisplayRadius>20</specialDisplayRadius>
+	</ThingDef>
+
+	<ThingDef ParentName="FurnitureBase">
+		<defName>PRF_CrystalChandelierLarge</defName>
+		<label>large crystal chandelier</label>
+		<graphicData>
+			<texPath>Building/CrystalChandelier</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<size>(3,3)</size>
+		<rotatable>false</rotatable>
+		<fillPercent>0</fillPercent>
+		<constructEffect>ConstructMetal</constructEffect>
+		<selectable>true</selectable>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>Blueprint</altitudeLayer>
+		<passability>Standable</passability>
+		<designationCategory>Furniture</designationCategory>
+		<statBases>
+			<Flammability>0</Flammability>
+			<WorkToBuild>500</WorkToBuild>
+			<Mass>6</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designatorDropdown>PRF_Chandelier</designatorDropdown>
+		<costList>
+			<PRF_CrystalPowder>20</PRF_CrystalPowder>
+			<WoodLog>20</WoodLog>
+			<PRF_Iron>5</PRF_Iron>
+		</costList>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>25</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<specialDisplayRadius>25</specialDisplayRadius>
+	</ThingDef>
+
+	<ThingDef ParentName="FurnitureBase">
+		<defName>PRF_CrystalChandelierShadowSmall</defName>
+		<label>small crystal chandelier (shadow)</label>
+		<graphicData>
+			<texPath>Building/CrystalChandelier_Shadow</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(0.75,0.75)</drawSize>
+		</graphicData>
+		<size>(1,1)</size>
+		<constructEffect>ConstructMetal</constructEffect>
+		<rotatable>false</rotatable>
+		<fillPercent>0</fillPercent>
+		<selectable>true</selectable>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>Blueprint</altitudeLayer>
+		<passability>Standable</passability>
+		<designationCategory>Furniture</designationCategory>
+		<statBases>
+			<Flammability>0</Flammability>
+			<WorkToBuild>300</WorkToBuild>
+			<Mass>2</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designatorDropdown>PRF_Chandelier</designatorDropdown>
+		<costList>
+			<PRF_CrystalPowder>10</PRF_CrystalPowder>
+			<WoodLog>10</WoodLog>
+			<PRF_Iron>5</PRF_Iron>
+		</costList>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>15</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<specialDisplayRadius>15</specialDisplayRadius>
+	</ThingDef>
+
+	<ThingDef ParentName="FurnitureBase">
+		<defName>PRF_CrystalChandelierShadowMedium</defName>
+		<label>medium crystal chandelier (shadow)</label>
+		<graphicData>
+			<texPath>Building/CrystalChandelier_Shadow</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<size>(2,2)</size>
+		<rotatable>false</rotatable>
+		<constructEffect>ConstructMetal</constructEffect>
+		<fillPercent>0</fillPercent>
+		<selectable>true</selectable>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>Blueprint</altitudeLayer>
+		<passability>Standable</passability>
+		<designationCategory>Furniture</designationCategory>
+		<statBases>
+			<Flammability>0</Flammability>
+			<WorkToBuild>400</WorkToBuild>
+			<Mass>4</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designatorDropdown>PRF_Chandelier</designatorDropdown>
+		<costList>
+			<PRF_CrystalPowder>15</PRF_CrystalPowder>
+			<WoodLog>15</WoodLog>
+			<PRF_Iron>5</PRF_Iron>
+		</costList>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>20</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<specialDisplayRadius>20</specialDisplayRadius>
+	</ThingDef>
+
+	<ThingDef ParentName="FurnitureBase">
+		<defName>PRF_CrystalChandelierShadowLarge</defName>
+		<label>large crystal chandelier (shadow)</label>
+		<graphicData>
+			<texPath>Building/CrystalChandelier_Shadow</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<size>(3,3)</size>
+		<rotatable>false</rotatable>
+		<fillPercent>0</fillPercent>
+		<constructEffect>ConstructMetal</constructEffect>
+		<selectable>true</selectable>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<altitudeLayer>Blueprint</altitudeLayer>
+		<passability>Standable</passability>
+		<designationCategory>Furniture</designationCategory>
+		<statBases>
+			<Flammability>0</Flammability>
+			<WorkToBuild>500</WorkToBuild>
+			<Mass>6</Mass>
+			<Beauty>10</Beauty>
+		</statBases>
+		<clearBuildingArea>false</clearBuildingArea>
+		<designatorDropdown>PRF_Chandelier</designatorDropdown>
+		<costList>
+			<PRF_CrystalPowder>20</PRF_CrystalPowder>
+			<WoodLog>20</WoodLog>
+			<PRF_Iron>5</PRF_Iron>
+		</costList>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="ProjectRimFactory.Misc.CompProperties_Glower_ColorPick">
+				<glowRadius>25</glowRadius>
+				<glowColor>(252,199,139,0)</glowColor>
+				<key>PRF_Warm_White</key>
+				<moreColors>
+					<li>
+						<key>PRF_Bright_White</key>
+						<color>(245,245,245,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cool_White</key>
+						<color>(140,200,250,0)</color>
+					</li>
+					<li>
+						<key>PRF_Blue</key>
+						<color>(80,80,217,0)</color>
+					</li>
+					<li>
+						<key>PRF_Cyan</key>
+						<color>(10,245,245,0)</color>
+					</li>
+				</moreColors>
+				<prerequisites>
+					<li>ColoredLights</li>
+				</prerequisites>
+			</li>
+		</comps>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<specialDisplayRadius>25</specialDisplayRadius>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ===================================== Charcoal ======================================== -->
+  <RecipeDef>
+    <defName>PRF_MakeCharcoal</defName>
+    <label>make charcoal</label>
+    <description>By burning wood anaerobically it can be turned into almost pure carbon. This is charcoal.</description>
+    <jobString>making charcoal.</jobString>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <workAmount>700</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WoodLog</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <PRF_Coal>10</PRF_Coal>
+    </products>
+    <researchPrerequisite>Stonecutting</researchPrerequisite>
+    <recipeUsers>
+      <li>PRF_FueledStoneSmelter</li>
+      <li>ElectricSmelter</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <!-- ===================================== Coal to Chemfuel ======================================== -->
+  <RecipeDef>
+    <defName>PRF_ChemfuelFromCoal</defName>
+    <label>make chemfuel from coal</label>
+    <description>Make a batch of chemfuel by extracting and condensing coal gas from coal.</description>
+    <jobString>Refining chemfuel from Coal.</jobString>
+    <effectWorking>Cremate</effectWorking>
+    <soundWorking>Recipe_Cremate</soundWorking>
+    <workAmount>2000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PRF_Coal</li>
+          </thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PRF_Coal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Chemfuel>10</Chemfuel>
+    </products>
+    <recipeUsers>
+      <li>BiofuelRefinery</li>
+    </recipeUsers>
+  </RecipeDef>
+
+</Defs>

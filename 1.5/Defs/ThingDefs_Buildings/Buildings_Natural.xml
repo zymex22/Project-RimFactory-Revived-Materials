@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- This File include all worldgen ores added by PRF - Materials -->
+
+
+  <!-- ============================== Iron Ore Gen ================================ -->
+  <ThingDef ParentName="RockBase">
+    <defName>PRF_MineableIron</defName>
+    <label>iron ore</label>
+    <description>Rock containing bits of iron.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(153,88,70)</colorTwo>
+      <color>(107,94,97)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1500</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>PRF_Iron</mineableThing>
+      <mineableYield>40</mineableYield>
+      <mineableScatterCommonality>1</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>15~25</mineableScatterLumpSizeRange>
+    </building>
+  </ThingDef>
+
+  <!-- ============================== Copper Ore Gen ================================ -->
+  <ThingDef ParentName="RockBase">
+    <defName>PRF_MineableCopper</defName>
+    <label>copper ore</label>
+    <description>Rock containing bits of copper.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <colorTwo>(115,170,152)</colorTwo>
+      <color>(126,114,80)</color>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>PRF_Copper</mineableThing>
+      <mineableYield>55</mineableYield>
+      <mineableScatterCommonality>0.8</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>15~20</mineableScatterLumpSizeRange>
+    </building>
+  </ThingDef>
+
+  <!-- ============================== Coal Ore Gen ================================ -->
+  <ThingDef ParentName="RockBase">
+    <defName>PRF_MineableCoal</defName>
+    <label>coal</label>
+    <description>Coal is a combustible black or brownish-black sedimentary rock, formed as rock strata called coal seams.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(30,30,30)</color>
+      <colorTwo>(88,88,88)</colorTwo>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>PRF_Coal</mineableThing>
+      <mineableYield>40</mineableYield>
+      <mineableScatterCommonality>0.2</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>15~30</mineableScatterLumpSizeRange>
+    </building>
+  </ThingDef>
+
+  <!-- ============================== Quartz Ore Gen ================================ -->
+  <ThingDef ParentName="RockBase">
+    <defName>PRF_MineableQuartz</defName>
+    <label>quartz</label>
+    <description>Quartz is a natural crystalline material with many uses.  For some reason the quartz here glows,, you probably don't want to know why.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/CrystalFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(97,95,105)</color>
+      <colorTwo>(58,80,129)</colorTwo>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>PRF_quartz</mineableThing>
+      <mineableYield>20</mineableYield>
+      <mineableScatterCommonality>0.2</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>10~20</mineableScatterLumpSizeRange>
+    </building>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(140,185,250,86)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ============================== Natural Diamond Ore Gen ================================ -->
+  <ThingDef ParentName="RockBase">
+    <defName>PRF_MineableDiamond</defName>
+    <label>raw diamond</label>
+    <description>Diamond is a natural crystalline material with many uses once it is processed.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/CrystalFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(97,95,105)</color>
+      <colorTwo>(185,242,255)</colorTwo>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>PRF_RawDiamond</mineableThing>
+      <mineableYield>20</mineableYield>
+      <mineableScatterCommonality>0.2</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>10~20</mineableScatterLumpSizeRange>
+    </building>
+  </ThingDef>
+
+  <!-- ============================== Steel Slag Ore Gen ================================ -->
+  <ThingDef ParentName="RockBase">
+    <defName>PRF_MineableSteelSlag</defName>
+    <label>steel slags</label>
+    <description>The remains of some collapsed structure. Contains some scrap of buildings, needs smelting to be useful.</description>
+    <graphicData>
+      <texPath>Things/Building/Linked/RockFlecked_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(128,128,128)</color>
+      <colorTwo>(66,66,66)</colorTwo>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </statBases>
+    <building>
+      <isResourceRock>true</isResourceRock>
+      <mineableThing>ChunkSlagSteel</mineableThing>
+      <mineableYield>1</mineableYield>
+      <mineableScatterCommonality>0.15</mineableScatterCommonality>
+      <mineableScatterLumpSizeRange>
+        <min>50</min>
+        <max>50</max>
+      </mineableScatterLumpSizeRange>
+    </building>
+  </ThingDef>
+
+</Defs>

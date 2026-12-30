@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>PRF_quartz</defName>
+		<label>quartz crystals</label>
+		<description>Quartz crystals that have been exposed to everything that has happened to this rimworld.  Glows faintly, you probably do not want to think about it.</description>
+		<graphicData>
+			<texPath>Resources/PRF_CrystalOre</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+			<drawSize>(1.1,1.1)</drawSize>
+		</graphicData>
+		<soundInteract>ChunkRock_Drop</soundInteract>
+		<soundDrop>ChunkRock_Drop</soundDrop>
+		<statBases>
+			<MarketValue>2.0</MarketValue>
+			<MaxHitPoints>110</MaxHitPoints>
+			<Mass>0.6</Mass>
+			<Flammability>0.0</Flammability>
+			<DeteriorationRate>0.0</DeteriorationRate>
+		</statBases>
+		<thingCategories>
+			<li>ResourcesRaw</li>
+		</thingCategories>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<deepCommonality>1.0</deepCommonality>
+		<deepCountPerPortion>35</deepCountPerPortion>
+		<deepLumpSizeRange>10~40</deepLumpSizeRange>
+		<comps>
+			<li Class="CompProperties_Glower">
+				<glowRadius>5</glowRadius>
+				<glowColor>(175,198,233,86)</glowColor>
+			</li>
+		</comps>
+		<stuffProps>
+			<categories>
+				<li>PRF_Glassy</li>
+			</categories>
+			<commonality>0</commonality>
+			<constructEffect>ConstructMetal</constructEffect>
+			<color>(175,238,238)</color>
+			<soundImpactStuff>BulletImpact_Metal</soundImpactStuff>
+			<soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
+			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
+			<stuffAdjective>quartz</stuffAdjective>
+			<appearance>QuartzAM</appearance>
+			<statFactors>
+				<MaxHitPoints>1.5</MaxHitPoints>
+				<Beauty>1.15</Beauty>
+				<Flammability>0</Flammability>
+				<WorkToMake>2</WorkToMake>
+				<WorkToBuild>2</WorkToBuild>
+			</statFactors>
+		</stuffProps>
+	</ThingDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>PRF_CrystalPowder</defName>
+		<label>crystal powder</label>
+		<description>Chrushed quartz crystals, that is properly equivalent to Silica, which is commonly used in structural material, microelectronics and as abrasives.\nIt still have that strange glow? i wonder what sort of effect this will have on endproducts, properly safe, don't think about it.\nCan properly be used as some sort of lamps too?</description>
+		<graphicData>
+			<texPath>Resources/PRF_CrystalPowder</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(0.9,0.9)</drawSize>
+		</graphicData>
+		<soundInteract>ChunkRock_Drop</soundInteract>
+		<soundDrop>ChunkRock_Drop</soundDrop>
+		<useHitPoints>true</useHitPoints>
+		<statBases>
+			<MarketValue>0.1</MarketValue>
+			<MaxHitPoints>10</MaxHitPoints>
+			<Mass>0.05</Mass>
+			<Flammability>1.0</Flammability>
+			<DeteriorationRate>0.02</DeteriorationRate>
+			<StuffPower_Armor_Sharp>0.09</StuffPower_Armor_Sharp>
+			<StuffPower_Armor_Blunt>0.04</StuffPower_Armor_Blunt>
+			<StuffPower_Armor_Heat>8.2</StuffPower_Armor_Heat>
+			<StuffPower_Insulation_Cold>12</StuffPower_Insulation_Cold>
+			<StuffPower_Insulation_Heat>12</StuffPower_Insulation_Heat>
+			<SharpDamageMultiplier>-0.4</SharpDamageMultiplier>
+			<BluntDamageMultiplier>-0.9</BluntDamageMultiplier>
+		</statBases>
+		<tradeability>All</tradeability>
+		<thingCategories>
+			<li>ResourcesRaw</li>
+		</thingCategories>
+		<comps>
+			<li Class="CompProperties_Glower">
+				<glowRadius>2</glowRadius>
+				<glowColor>(175,198,233,86)</glowColor>
+			</li>
+		</comps>
+		<burnableByRecipe>true</burnableByRecipe>
+		<smeltable>false</smeltable>
+	</ThingDef>
+
+</Defs>
